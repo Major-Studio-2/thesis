@@ -1,8 +1,9 @@
 ### Thesis
 ## Literature Review
 
-<ul>
-Watkins, Glenn. *Proof through the night music and the Great War Glenn Watkins.* Berkeley u.a.: Univ. of California Press, 2003. </ul>
+- Watkins, Glenn. *Proof through the Night: Music and the Great War.*  
+  Berkeley: University of California Press, 2003.
+
 
 Near by book 
 Musical Portraits

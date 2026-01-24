@@ -2,8 +2,7 @@
 ## Literature Review
 
 Book 1
-Proof through the night: music and the great war
-Watkins, Glenn, 1927 - author
+Watkins, Glenn. *Proof through the night music and the Great War Glenn Watkins.* Berkeley u.a.: Univ. of California Press, 2003. 
 
 Near by book 
 Musical Portraits

@@ -6,16 +6,13 @@
 Abbate, Carolyn. “Music—Drastic or Gnostic?” *Critical Inquiry* 30, no. 3 (March 2004): 505–36.  
 &nbsp;&nbsp;&nbsp;&nbsp;https://doi.org/10.1086/421160.
 
-Bakhtin, Mikhail Mikhailovich, Caryl Emerson, and Michael Holquist.  
-*The Dialogic Imagination: Four Essays.*  
+Bakhtin, Mikhail Mikhailovich, Caryl Emerson, and Michael Holquist. *The Dialogic Imagination: Four Essays.*  
 &nbsp;&nbsp;&nbsp;&nbsp;Austin: University of Texas Press, 1981.
 
-Dalaker, Ingrid Loe, Dagmara Łopatowska-Romsvik, and Anne Jorunn Kydland Lysdahl.  
-*East of Noise: Eivind Groven, Composer, Ethnomusicologist, Researcher.*  
+Dalaker, Ingrid Loe, Dagmara Łopatowska-Romsvik, and Anne Jorunn Kydland Lysdahl. *East of Noise: Eivind Groven, Composer, Ethnomusicologist, Researcher.*  
 &nbsp;&nbsp;&nbsp;&nbsp;Oslo: Akademika Publishing, 2013.
 
-de Machaut, Guillaume, Domenic Leo, R. Barton Palmer, Yolanda Plumley, and Uri Smilansky.  
-*The Complete Poetry & Music*. Vol. 1, *The Debate Poems*.  
+de Machaut, Guillaume, Domenic Leo, R. Barton Palmer, Yolanda Plumley, and Uri Smilansky. *The Complete Poetry & Music*. Vol. 1, *The Debate Poems*.  
 &nbsp;&nbsp;&nbsp;&nbsp;Kalamazoo, MI: Medieval Institute, Western Michigan University, 2016.
 
 Walden, Joshua S. *Musical Portraits: The Composition of Identity in Contemporary and Experimental Music.*  

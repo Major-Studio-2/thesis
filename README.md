@@ -11,18 +11,17 @@ Walden, Joshua S. *Musical Portraits: The Composition of Identity in Contemporar
 Abbate, Carolyn. *“Music—Drastic or Gnostic?” Critical Inquiry* 30, no. 3 (March 2004): 505–36.  
 &nbsp;&nbsp;&nbsp;&nbsp;https://doi.org/10.1086/421160.
 
-Book 2
-East of Noise
-Composer, ethnomusicologist, researcher
-Eivind Groven 
+Dalaker, Ingrid Loe, Dagmara Łopatowska-Romsvik, and Anne Jorunn Kydland Lysdahl.  
+*East of Noise: Eivind Groven, Composer, Ethnomusicologist, Researcher.*  
+&nbsp;&nbsp;&nbsp;&nbsp;Oslo: Akademika Publishing, 2013.
 
-Near by book
-The Complete poetry & music
-Guillaume de Machaut
-R. Barton Palmer and Yolanda Plumley
+de Machaut, Guillaume, Domenic Leo, R. Barton Palmer, Yolanda Plumley, and Uri Smilansky.  
+*The Complete Poetry & Music*. Vol. 1, *The Debate Poems*.  
+&nbsp;&nbsp;&nbsp;&nbsp;Kalamazoo, MI: Medieval Institute, Western Michigan University, 2016.
 
-Bibliography
-Bakhtin, Mikhail M. The Dialogic Imagination: Four Essays Trans. Carl Emerson and Michael Holquist Austin, TX. University of Texas Press 1981
+Bakhtin, Mikhail Mikhailovich, Caryl Emerson, and Michael Holquist.  
+*The Dialogic Imagination: Four Essays.*  
+&nbsp;&nbsp;&nbsp;&nbsp;Austin: University of Texas Press, 1981.
 
 
 

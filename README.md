@@ -2,14 +2,13 @@
 ## Literature Review
 
 ### Bibliography
-Watkins, Glenn. *Proof through the Night: Music and the Great War.*  
-&nbsp;&nbsp;&nbsp;&nbsp;Berkeley: University of California Press, 2003.
 
-Walden, Joshua S. *Musical Portraits: The Composition of Identity in Contemporary and Experimental Music.*  
-&nbsp;&nbsp;&nbsp;&nbsp;New York, NY: Oxford University Press, 2018.
-
-Abbate, Carolyn. *“Music—Drastic or Gnostic?” Critical Inquiry* 30, no. 3 (March 2004): 505–36.  
+Abbate, Carolyn. “Music—Drastic or Gnostic?” *Critical Inquiry* 30, no. 3 (March 2004): 505–36.  
 &nbsp;&nbsp;&nbsp;&nbsp;https://doi.org/10.1086/421160.
+
+Bakhtin, Mikhail Mikhailovich, Caryl Emerson, and Michael Holquist.  
+*The Dialogic Imagination: Four Essays.*  
+&nbsp;&nbsp;&nbsp;&nbsp;Austin: University of Texas Press, 1981.
 
 Dalaker, Ingrid Loe, Dagmara Łopatowska-Romsvik, and Anne Jorunn Kydland Lysdahl.  
 *East of Noise: Eivind Groven, Composer, Ethnomusicologist, Researcher.*  
@@ -19,9 +18,18 @@ de Machaut, Guillaume, Domenic Leo, R. Barton Palmer, Yolanda Plumley, and Uri S
 *The Complete Poetry & Music*. Vol. 1, *The Debate Poems*.  
 &nbsp;&nbsp;&nbsp;&nbsp;Kalamazoo, MI: Medieval Institute, Western Michigan University, 2016.
 
-Bakhtin, Mikhail Mikhailovich, Caryl Emerson, and Michael Holquist.  
-*The Dialogic Imagination: Four Essays.*  
-&nbsp;&nbsp;&nbsp;&nbsp;Austin: University of Texas Press, 1981.
+Walden, Joshua S. *Musical Portraits: The Composition of Identity in Contemporary and Experimental Music.*  
+&nbsp;&nbsp;&nbsp;&nbsp;New York, NY: Oxford University Press, 2018.
+
+Watkins, Glenn. *Proof through the Night: Music and the Great War.*  
+&nbsp;&nbsp;&nbsp;&nbsp;Berkeley: University of California Press, 2003.
+
+
+
+
+
+
+
 
 
 

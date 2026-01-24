@@ -1,17 +1,15 @@
-### Thesis
+# Thesis
 ## Literature Review
 
-# Bibliography
+### Bibliography
 Watkins, Glenn. *Proof through the Night: Music and the Great War.*  
 &nbsp;&nbsp;&nbsp;&nbsp;Berkeley: University of California Press, 2003.
 
+Walden, Joshua S. *Musical Portraits: The Composition of Identity in Contemporary and Experimental Music.*  
+&nbsp;&nbsp;&nbsp;&nbsp;New York, NY: Oxford University Press, 2018.
 
-Near by book 
-Musical Portraits
-Joshua S. Walden
-
-Bibliography from Musical Portraits 
-Abbate, Carolyn "Music_Drstic or Gnostic?" Critical Inquiry
+Abbate, Carolyn. *“Music—Drastic or Gnostic?” Critical Inquiry* 30, no. 3 (March 2004): 505–36.  
+&nbsp;&nbsp;&nbsp;&nbsp;https://doi.org/10.1086/421160.
 
 Book 2
 East of Noise
